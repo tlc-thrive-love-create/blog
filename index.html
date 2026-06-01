@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="AI-powered real-time interview copilot prototype with resume intelligence, question detection, coaching, and browser overlay support." />
+    <title>Interview Copilot AI</title>
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <main>
+      <section class="hero">
+        <nav>
+          <div class="brand">✦ Interview Copilot AI</div>
+          <a href="#dashboard">Dashboard</a>
+        </nav>
+        <div class="hero-content">
+          <div>
+            <span class="eyebrow">Real-time interview assistant</span>
+            <h1>Instant, personalized answers for live interviews.</h1>
+            <p>
+              A functional prototype that combines real-time transcription, resume intelligence,
+              job-description analysis, answer generation, coaching, and mock interview workflows.
+            </p>
+            <div class="hero-actions">
+              <button id="analyzeHero">✦ Analyze question</button>
+              <button class="secondary" id="listenButton">🎙 Start live dictation</button>
+            </div>
+          </div>
+          <div class="floating-window">
+            <div class="window-bar"><span></span> Zoom / Meet / Teams Extension Overlay</div>
+            <section class="response empty-state" id="overlayResponse">
+              <div class="spark">✦</div>
+              <h2>Ready for the next question</h2>
+              <p>Paste interview audio text, click “Analyze question,” or use live dictation in supported browsers.</p>
+            </section>
+          </div>
+        </div>
+      </section>
+
+      <section class="workspace">
+        <div class="input-column">
+          <label>Candidate Knowledge Base<textarea id="resumeInput"></textarea></label>
+          <label>Job Description<textarea id="jobInput"></textarea></label>
+          <label>Company Research Notes<textarea id="companyInput"></textarea></label>
+        </div>
+
+        <div class="interview-column">
+          <label>Live Interview Transcript<textarea id="transcriptInput"></textarea></label>
+          <div class="insights">
+            <article class="stat-card"><span>Profile skills</span><strong id="profileSkills">0</strong></article>
+            <article class="stat-card"><span>Job matches</span><strong id="jobMatches">0</strong></article>
+            <article class="stat-card"><span>Filler words</span><strong id="fillerWords">0</strong></article>
+            <article class="stat-card"><span>Clarity</span><strong id="clarityScore">100%</strong></article>
+          </div>
+          <section class="response empty-state" id="mainResponse">
+            <div class="spark">✦</div>
+            <h2>Ready for the next question</h2>
+            <p>The copilot will show a full answer, short answer, bullets, confidence score, and follow-up questions.</p>
+          </section>
+        </div>
+      </section>
+
+      <section id="dashboard" class="dashboard">
+        <div class="section-heading">
+          <span class="eyebrow">Complete platform blueprint</span>
+          <h2>Everything needed for a production interview copilot</h2>
+        </div>
+        <div class="feature-grid">
+          <article><h3>Resume Intelligence</h3><p>Upload resumes, cover letters, LinkedIn profiles, certifications, portfolios, and work samples to create reusable candidate memory.</p></article>
+          <article><h3>RAG Knowledge Base</h3><p>Store resume versions, applications, cover letters, interview history, recruiter notes, and vector-searchable evidence.</p></article>
+          <article><h3>Question Detection</h3><p>Detect interviewer questions, classify behavioral, situational, technical, marketing, and general prompts, then draft tailored responses.</p></article>
+          <article><h3>Coaching Feedback</h3><p>Track pace, filler words, clarity, confidence, eye contact, and body-language cues for improvement over time.</p></article>
+          <article><h3>Company Research</h3><p>Summarize mission, products, leadership, recent news, services, and trends to personalize every answer.</p></article>
+          <article><h3>Mock Interview Mode</h3><p>Practice with recruiter-style questions, scores, coaching tips, and longitudinal progress tracking.</p></article>
+        </div>
+        <div class="timeline">
+          <article class="stat-card"><span>Upcoming interviews</span><strong>3</strong></article>
+          <article class="stat-card"><span>Supported calls</span><strong>Zoom · Teams · Meet · Webex</strong></article>
+          <article class="stat-card"><span>Model layer</span><strong>Latest OpenAI + Whisper</strong></article>
+        </div>
+      </section>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
