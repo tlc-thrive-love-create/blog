@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Interview Copilot Overlay",
+  "version": "1.0.0",
+  "description": "Lightweight floating interview answer overlay for Zoom, Microsoft Teams, Google Meet, and Webex browser sessions.",
+  "permissions": ["activeTab", "storage"],
+  "host_permissions": [
+    "https://*.zoom.us/*",
+    "https://teams.microsoft.com/*",
+    "https://meet.google.com/*",
+    "https://*.webex.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.zoom.us/*",
+        "https://teams.microsoft.com/*",
+        "https://meet.google.com/*",
+        "https://*.webex.com/*"
+      ],
+      "js": ["overlay.js"]
+    }
+  ]
+}
